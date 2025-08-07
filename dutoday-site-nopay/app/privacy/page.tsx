@@ -1,0 +1,1 @@
+export default function Page(){return <div className='p-8'><h1 className='text-2xl font-bold'>Privacy</h1><p className='mt-2 text-neutral-600 dark:text-neutral-300'>We respect your privacy. Details coming soon.</p></div>}

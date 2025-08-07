@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --radius: 0.75rem;
+}
+
+html, body {
+  height: 100%;
+}
+
+.gradient-text {
+  background-image: linear-gradient(90deg, #FAC301, #F50057);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
